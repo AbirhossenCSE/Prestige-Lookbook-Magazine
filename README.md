@@ -105,7 +105,8 @@ Every picture comes from the supplied magazine. No stock photography was needed.
 | --- | --- |
 | `assets/pages/*` | The 36 pages embedded in the client's flipbook. Pages 6 and 7 differ from the PDF proof, which shows a visible seam down the house; the flipbook version is clean |
 | `assets/img/staircase-*` | Photograph on page 10. Replaceable |
-| `assets/img/roofline-*` | Cover photograph. Replaceable |
+| `assets/img/entrance-*` | Photograph on page 26. Replaceable |
+| `assets/img/facade-*` | Cover photograph. Replaceable |
 | `assets/img/logo-*` | Supplied logo, plus an ivory version for dark backgrounds |
 
 Fonts are Libre Caslon Condensed, Crimson Pro and Montserrat, all under the SIL Open Font License and served from the site itself.

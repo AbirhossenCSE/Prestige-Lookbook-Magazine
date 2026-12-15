@@ -26,7 +26,8 @@ async function crop(n, box, name, sizes) {
   }
 }
 await crop(10, { left: 0, top: 0, width: 1400, height: 935 }, 'staircase', [1400, 800]);
-await crop(1, { left: 0, top: 470, width: 1400, height: 500 }, 'roofline', [1400, 800]);
+await crop(1, { left: 180, top: 333, width: 1220, height: 562 }, 'facade', [1220, 800]);
+await crop(26, { left: 240, top: 110, width: 920, height: 1230 }, 'entrance', [920, 600]);
 
 // Logo: original bronze, plus an ivory version for dark backgrounds.
 const logo = await sharp(path.join(root, 'source/logo-original.webp')).trim({ threshold: 8 }).resize(900).png().toBuffer({ resolveWithObject: true });
