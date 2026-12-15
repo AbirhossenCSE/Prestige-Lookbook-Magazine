@@ -9,7 +9,7 @@ export function About() {
           <img
             src="/assets/img/staircase-1400.webp"
             srcSet="/assets/img/staircase-800.webp 800w, /assets/img/staircase-1400.webp 1400w"
-            sizes="(max-width: 860px) 100vw, 58vw"
+            sizes="(max-width: 860px) 100vw, 52vw"
             width={1400}
             height={935}
             loading="lazy"
@@ -17,6 +17,7 @@ export function About() {
           />
         </Reveal>
         <div className="about-copy">
+          <p className="eyebrow">About the magazine</p>
           <h2 id="about-title">More Than a Magazine. An Experience.</h2>
           <p className="deck">Made to be left out on the table, picked up, and opened again.</p>
           <p>
