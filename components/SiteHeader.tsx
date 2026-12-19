@@ -61,10 +61,10 @@ export function SiteHeader() {
   const close = () => setOpen(false);
 
   return (
-    <header ref={header} className={`site-header${scrolled ? ' scrolled' : ''}`} id="top">
+    <header ref={header} className={`site-header${scrolled ? ' scrolled' : ''}`}>
       <div className="wrap header-row">
-        <a className="logo" href="#top" aria-label="Prestige Lookbook Magazine, home">
-          <img src="/assets/img/logo-bronze.webp" width={900} height={136} alt="Prestige Lookbook Magazine" />
+        <a className="logo" href="#top" aria-label="Prestige Lookbook Homes, home">
+          <img src="/assets/img/logo-bronze.webp" width={900} height={133} alt="Prestige Lookbook Homes" />
         </a>
         <button
           ref={toggle}

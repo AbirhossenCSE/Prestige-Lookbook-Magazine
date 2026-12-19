@@ -1,4 +1,4 @@
-import { pageSrc, pageSrcSet } from '@/lib/magazine';
+import { pageSrc } from '@/lib/magazine';
 import { OpenPageButton } from '../actions';
 import { Places } from '../Places';
 
@@ -9,10 +9,11 @@ export function Hero() {
       <div className="wrap hero-grid">
         <div className="hero-copy">
           <Places />
-          <h1 id="hero-title">A World of Refined Living, Beautifully Presented.</h1>
+          <h1 id="hero-title">Exceptional Homes Across Dallas–Fort Worth.</h1>
           <p className="lead">
-            Discover Prestige Lookbook, a luxury magazine showcasing thoughtfully presented businesses, inspiring
-            spaces, and elevated experiences across Highland Park, Preston Hollow, and University Park.
+            Prestige Lookbook Homes is a luxury real estate magazine showcasing distinctive properties across the
+            Dallas–Fort Worth Metroplex. Explore beautiful interiors, discover the details that make each home unique,
+            and connect with the real estate professionals who represent them.
           </p>
           <div className="actions">
             <a className="btn btn-navy" href="#lookbook">Explore the Lookbook</a>
@@ -26,13 +27,11 @@ export function Hero() {
           </div>
           <OpenPageButton page={1} className="hero-cover" label="Open the magazine from the cover">
             <img
-              src={pageSrc(1)}
-              srcSet={pageSrcSet(1)}
-              sizes="(max-width: 860px) 72vw, 36vw"
-              width={1400}
-              height={1600}
+              src="/assets/img/cover-dfw.webp"
+              width={928}
+              height={1057}
               fetchPriority="high"
-              alt="Prestige Lookbook Magazine cover: a limestone hotel with navy rooflines, lit at dusk"
+              alt="Prestige Lookbook Homes, Dallas–Fort Worth Edition cover: a limestone entry with a sweeping staircase and chandelier"
             />
           </OpenPageButton>
         </div>

@@ -24,13 +24,13 @@ const crimson = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://prestigelookbook.com'),
-  title: 'Prestige Lookbook Magazine | Highland Park, Preston Hollow, University Park',
+  title: 'Prestige Lookbook Homes | Dallas–Fort Worth',
   description:
-    'Prestige Lookbook is a luxury coffee-table magazine presenting businesses, spaces and experiences across Highland Park, Preston Hollow and University Park. Read the digital Lookbook or request advertising information.',
+    'Prestige Lookbook Homes is a luxury real estate magazine showcasing distinctive properties across the Dallas–Fort Worth Metroplex. Explore the digital Lookbook or request advertising information.',
   openGraph: {
     type: 'website',
-    siteName: 'Prestige Lookbook Magazine',
-    title: 'Prestige Lookbook Magazine',
+    siteName: 'Prestige Lookbook Homes',
+    title: 'Prestige Lookbook Homes',
     description: 'A world of refined living, beautifully presented. Turn the pages of the digital Lookbook.',
     images: [{ url: '/assets/img/share.jpg', width: 1200, height: 630 }],
   },

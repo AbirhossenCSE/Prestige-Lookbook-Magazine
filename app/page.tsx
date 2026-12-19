@@ -13,6 +13,7 @@ import { Subscribe } from '@/components/sections/Subscribe';
 export default function HomePage() {
   return (
     <SiteProvider>
+      <div id="top" aria-hidden="true" />
       <a className="skip" href="#main">Skip to content</a>
       <SiteHeader />
       <main id="main">

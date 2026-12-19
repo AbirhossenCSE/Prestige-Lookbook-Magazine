@@ -299,7 +299,7 @@ export function Flipbook() {
           onKeyDown={onKeyDown}
         >
           <div className="v-top">
-            <img src="/assets/img/logo-ivory.webp" width={900} height={136} alt="Prestige Lookbook Magazine" loading="lazy" />
+            <img src="/assets/img/logo-ivory.webp" width={900} height={133} alt="Prestige Lookbook Homes" loading="lazy" />
             <button type="button" className="v-close" onClick={requestClose}>Close <span aria-hidden="true">&times;</span></button>
           </div>
 

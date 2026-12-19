@@ -18,7 +18,7 @@ interface TextFieldProps extends InputHTMLAttributes<HTMLInputElement> {
 export function TextField({ id, label, error, required, ...input }: TextFieldProps) {
   return (
     <div className="field">
-      <label htmlFor={id}>{label}{!required && <> <span>(optional)</span></>}</label>
+      <label htmlFor={id}>{label} {required ? <span className="req" aria-hidden="true">*</span> : <span className="opt">Optional</span>}</label>
       <input id={id} required={required} {...input} {...errorProps(id, error)} />
       <FieldError id={id} error={error} />
     </div>
